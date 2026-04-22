@@ -1,0 +1,83 @@
+/* Vault — Design Tokens */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap');
+
+:root {
+  --color-obsidian: #141414;
+  --color-ivory: #FAFAF8;
+  --color-gold: #C9A84C;
+  --color-gold-light: #DEC068;
+  --color-gold-muted: #A8893A;
+  --color-linen: #F0EDE6;
+  --color-stone: #9B9589;
+  --color-feather: #E2DDD6;
+
+  --color-bg: var(--color-ivory);
+  --color-bg-alt: var(--color-linen);
+  --color-bg-dark: var(--color-obsidian);
+  --color-text-primary: var(--color-obsidian);
+  --color-text-secondary: var(--color-stone);
+  --color-text-inverse: var(--color-ivory);
+  --color-accent: var(--color-gold);
+  --color-border: var(--color-feather);
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Jost', system-ui, sans-serif;
+
+  --text-hero: clamp(3rem, 5.5vw, 5rem);
+  --text-h1: clamp(2.25rem, 4vw, 3.75rem);
+  --text-h2: clamp(1.625rem, 2.5vw, 2.5rem);
+  --text-h3: 1.25rem;
+  --text-body: 0.9375rem;
+  --text-caption: 0.75rem;
+
+  --leading-hero: 1.1;
+  --leading-heading: 1.15;
+  --leading-body: 1.85;
+
+  --space-section: 7rem;
+  --space-section-sm: 5rem;
+  --border-radius: 0;
+
+  --nav-bg: var(--color-ivory);
+  --nav-text: var(--color-obsidian);
+  --footer-bg: var(--color-obsidian);
+  --footer-text: var(--color-stone);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg);
+  font-weight: 300;
+  letter-spacing: 0.01em;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  line-height: var(--leading-heading);
+  font-weight: 400;
+}
+
+.link-underline {
+  position: relative;
+  text-decoration: none;
+  color: var(--color-obsidian);
+}
+
+.link-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--color-gold);
+  transition: width 0.3s ease;
+}
+
+.link-underline:hover::after {
+  width: 100%;
+}

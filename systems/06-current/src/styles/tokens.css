@@ -1,0 +1,70 @@
+/* Current — Design Tokens */
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --color-slate: #2B3A52;
+  --color-slate-light: #3D5068;
+  --color-slate-dark: #1C2738;
+  --color-electric: #2563EB;
+  --color-electric-light: #3B82F6;
+  --color-electric-dark: #1D4ED8;
+  --color-cool: #F8FAFC;
+  --color-muted: #64748B;
+  --color-border: #E2E8F0;
+  --color-white: #FFFFFF;
+  --color-ink: #0F172A;
+
+  --color-bg: var(--color-white);
+  --color-bg-alt: var(--color-cool);
+  --color-bg-dark: var(--color-slate);
+  --color-text-primary: var(--color-ink);
+  --color-text-secondary: var(--color-muted);
+  --color-text-inverse: #ffffff;
+  --color-accent: var(--color-electric);
+  --color-border-default: var(--color-border);
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  --text-hero: clamp(2.5rem, 5vw, 4.5rem);
+  --text-h1: clamp(2rem, 4vw, 3.5rem);
+  --text-h2: clamp(1.5rem, 2.75vw, 2.25rem);
+  --text-h3: 1.25rem;
+  --text-body: 1rem;
+
+  --leading-hero: 1.15;
+  --leading-heading: 1.2;
+  --leading-body: 1.75;
+
+  --space-section: 5.5rem;
+  --space-section-sm: 4rem;
+  --border-radius: 0.5rem;
+  --border-radius-pill: 9999px;
+
+  --btn-primary-bg: var(--color-electric);
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: var(--color-electric-dark);
+  --btn-primary-radius: 9999px;
+  --btn-secondary-border: var(--color-slate);
+  --btn-secondary-text: var(--color-slate);
+  --btn-secondary-radius: 9999px;
+  --nav-bg: var(--color-white);
+  --nav-text: var(--color-ink);
+  --nav-active: var(--color-electric);
+  --footer-bg: var(--color-slate-dark);
+  --footer-text: var(--color-cool);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  line-height: var(--leading-heading);
+}

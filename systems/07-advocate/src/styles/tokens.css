@@ -1,0 +1,78 @@
+/* Advocate — Design Tokens */
+
+@import url('https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap');
+
+:root {
+  --color-plum: #3D1A5E;
+  --color-plum-light: #5A2D82;
+  --color-plum-dark: #280E3F;
+  --color-plum-tint: #F3EEF8;
+  --color-amber: #E07B39;
+  --color-amber-light: #EB9557;
+  --color-amber-dark: #C0622A;
+  --color-warm: #6B6570;
+  --color-lilac: #D5C9E2;
+  --color-parchment: #FDFCFB;
+
+  --color-bg: var(--color-parchment);
+  --color-bg-alt: var(--color-plum-tint);
+  --color-bg-dark: var(--color-plum);
+  --color-text-primary: #1A0A29;
+  --color-text-secondary: var(--color-warm);
+  --color-text-inverse: var(--color-parchment);
+  --color-accent: var(--color-amber);
+  --color-border: var(--color-lilac);
+
+  --font-display: 'Spectral', Georgia, serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+
+  --text-hero: clamp(2.25rem, 4.5vw, 4rem);
+  --text-h1: clamp(1.875rem, 3.5vw, 3rem);
+  --text-h2: clamp(1.5rem, 2.5vw, 2.25rem);
+  --text-h3: 1.25rem;
+  --text-body: 1rem;
+
+  --leading-hero: 1.2;
+  --leading-heading: 1.25;
+  --leading-body: 1.8;
+
+  --space-section: 5rem;
+  --space-section-sm: 3.5rem;
+  --border-radius: 0.5rem;
+
+  --btn-primary-bg: var(--color-amber);
+  --btn-primary-text: #ffffff;
+  --btn-primary-hover: var(--color-amber-dark);
+  --btn-secondary-border: var(--color-plum);
+  --btn-secondary-text: var(--color-plum);
+  --banner-bg: var(--color-amber);
+  --banner-text: #ffffff;
+  --nav-bg: var(--color-parchment);
+  --nav-text: #1A0A29;
+  --nav-active: var(--color-plum);
+  --footer-bg: var(--color-plum-dark);
+  --footer-text: var(--color-lilac);
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  line-height: var(--leading-heading);
+}
+
+.urgent-banner {
+  background-color: var(--banner-bg);
+  color: var(--banner-text);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  padding: 0.5rem 1rem;
+}
